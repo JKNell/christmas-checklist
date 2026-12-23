@@ -1,8 +1,8 @@
 export default {
-apiKey: "AIzaSyAKSEu9cnKt4zgw5iDF3e_6IfZtkqa3M7I",
-authDomain: "christmas-checklist.firebaseapp.com",
-projectId: "christmas-checklist",
-storageBucket: "christmas-checklist.firebasestorage.app",
-messagingSenderId: "82799500169",
-appId: "1:82799500169:web:41defb999e5f8d942c9f58"
+  apiKey: "AIzaSyBBMf8FrZxflkfeoT4hKiUXkZVKx8E0tK4",
+  authDomain: "christmas-checklist-dev.firebaseapp.com",
+  projectId: "christmas-checklist-dev",
+  storageBucket: "christmas-checklist-dev.firebasestorage.app",
+  messagingSenderId: "518635348335",
+  appId: "1:518635348335:web:85ec0ebd8badd8df22089a"
 };
